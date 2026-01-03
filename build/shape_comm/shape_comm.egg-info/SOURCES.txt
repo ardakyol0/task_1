@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/shape_comm/shape_comm.egg-info/PKG-INFO
+../../build/shape_comm/shape_comm.egg-info/SOURCES.txt
+../../build/shape_comm/shape_comm.egg-info/dependency_links.txt
+../../build/shape_comm/shape_comm.egg-info/entry_points.txt
+../../build/shape_comm/shape_comm.egg-info/requires.txt
+../../build/shape_comm/shape_comm.egg-info/top_level.txt
+../../build/shape_comm/shape_comm.egg-info/zip-safe
+resource/shape_comm
+shape_comm/__init__.py
+shape_comm/shape_publisher.py
+shape_comm/shape_subscriber.py
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

@@ -1,0 +1,4 @@
+[console_scripts]
+shape_publisher = shape_comm.shape_publisher:main
+shape_subscriber = shape_comm.shape_subscriber:main
+
